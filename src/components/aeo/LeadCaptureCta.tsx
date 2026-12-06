@@ -79,7 +79,7 @@ export function LeadCaptureCta() {
           <button
             type="button"
             onClick={() => setStatus("idle")}
-            className="text-xs font-semibold text-[var(--theme-accent)] underline underline-offset-2 hover:text-[var(--theme-text)] cursor-pointer"
+            className="min-h-[44px] inline-flex items-center px-2 text-xs font-semibold text-[var(--theme-accent)] underline underline-offset-2 hover:text-[var(--theme-text)] cursor-pointer"
           >
             Enviar otra consulta
           </button>
@@ -96,11 +96,12 @@ export function LeadCaptureCta() {
             <input
               id="lead-name"
               type="text"
+              autoComplete="name"
               required
               value={name}
               onChange={(e) => setName(e.target.value)}
               placeholder="Ej. Carlos"
-              className="w-full rounded-lg border border-[var(--theme-border)] bg-[var(--theme-surface-elevated)] px-3 py-2 text-sm text-[var(--theme-text)] placeholder:text-[var(--theme-muted)]/60 focus:border-[var(--theme-accent)] focus:outline-none"
+              className="min-h-[44px] w-full rounded-lg border border-[var(--theme-border)] bg-[var(--theme-surface-elevated)] px-3 py-2 text-sm text-[var(--theme-text)] placeholder:text-[var(--theme-muted)]/60 focus:border-[var(--theme-accent)] focus:outline-none"
             />
           </div>
 
@@ -114,11 +115,13 @@ export function LeadCaptureCta() {
             <input
               id="lead-phone"
               type="tel"
+              autoComplete="tel"
+              inputMode="tel"
               required
               value={phone}
               onChange={(e) => setPhone(e.target.value)}
               placeholder="600 000 000"
-              className="w-full rounded-lg border border-[var(--theme-border)] bg-[var(--theme-surface-elevated)] px-3 py-2 text-sm text-[var(--theme-text)] placeholder:text-[var(--theme-muted)]/60 focus:border-[var(--theme-accent)] focus:outline-none"
+              className="min-h-[44px] w-full rounded-lg border border-[var(--theme-border)] bg-[var(--theme-surface-elevated)] px-3 py-2 text-sm text-[var(--theme-text)] placeholder:text-[var(--theme-muted)]/60 focus:border-[var(--theme-accent)] focus:outline-none"
             />
           </div>
 
@@ -133,7 +136,7 @@ export function LeadCaptureCta() {
               id="lead-city"
               value={city}
               onChange={(e) => setCity(e.target.value)}
-              className="w-full rounded-lg border border-[var(--theme-border)] bg-[var(--theme-surface-elevated)] px-3 py-2 text-sm text-[var(--theme-text)] focus:border-[var(--theme-accent)] focus:outline-none"
+              className="min-h-[44px] w-full rounded-lg border border-[var(--theme-border)] bg-[var(--theme-surface-elevated)] px-3 py-2 text-sm text-[var(--theme-text)] focus:border-[var(--theme-accent)] focus:outline-none"
             >
               {areaServed.map((area) => (
                 <option key={area} value={area}>
@@ -157,18 +160,18 @@ export function LeadCaptureCta() {
               value={details}
               onChange={(e) => setDetails(e.target.value)}
               placeholder="Ej. Piscina pierde 3 cm/día o el contador gira cerrado"
-              className="w-full rounded-lg border border-[var(--theme-border)] bg-[var(--theme-surface-elevated)] px-3 py-2 text-sm text-[var(--theme-text)] placeholder:text-[var(--theme-muted)]/60 focus:border-[var(--theme-accent)] focus:outline-none"
+              className="min-h-[44px] w-full rounded-lg border border-[var(--theme-border)] bg-[var(--theme-surface-elevated)] px-3 py-2 text-sm text-[var(--theme-text)] placeholder:text-[var(--theme-muted)]/60 focus:border-[var(--theme-accent)] focus:outline-none"
             />
           </div>
 
           <div className="sm:col-span-2 flex flex-wrap items-center justify-between gap-3 pt-1">
             <p className="text-xs text-[var(--theme-muted)]">
-              Sin spam · Diagnóstico con geófono y termografía · Atención urgente 24 h
+              Sin spam · Sin compromiso · Diagnóstico con geófono y termografía · Informe válido para seguros
             </p>
             <button
               type="submit"
               disabled={status === "sending"}
-              className="rounded-lg bg-[var(--theme-accent)] px-5 py-2.5 text-sm font-bold text-[var(--theme-accent-text)] hover:bg-[var(--theme-accent-hover)] transition-colors cursor-pointer disabled:opacity-50"
+              className="min-h-[44px] w-full sm:w-auto rounded-lg bg-[var(--theme-accent)] px-5 py-2.5 text-sm font-bold text-[var(--theme-accent-text)] hover:bg-[var(--theme-accent-hover)] transition-colors cursor-pointer disabled:opacity-50"
             >
               {status === "sending" ? "Enviando..." : monetization.ctaButtonText}
             </button>

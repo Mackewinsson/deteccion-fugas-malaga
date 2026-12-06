@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { ComparisonTable } from "@/components/aeo/ComparisonTable";
 import { DirectAnswerBox } from "@/components/aeo/DirectAnswerBox";
@@ -15,41 +16,127 @@ interface NichePageTemplateProps {
 }
 
 export function NichePageTemplate({ page }: NichePageTemplateProps) {
+  const isHome = page.slug === "";
+  const secondaryHref = page.showCalculator ? "#calculadora" : "#comparativa";
+  const secondaryLabel = page.showCalculator
+    ? "Calcular precio orientativo"
+    : "Ver comparativa de precios";
+
   const relatedPages = (page.relatedSlugs ?? [])
     .map((slug) => getPageBySlug(slug))
     .filter((p): p is NichePageData => Boolean(p));
 
+  const trustKpis = [
+    { label: "Localización Sin Obras", value: "Margen de 5 cm en 1–3 h" },
+    { label: "Geófono + Termografía + Gas Trazador", value: "Diagnóstico no destructivo" },
+    { label: "Informe Válido para Aseguradoras", value: "Documentación técnica oficial" },
+    { label: "Urgencias Málaga y Costa del Sol", value: "Atención local en 24 h" },
+  ];
+
   return (
     <>
       <JsonLd page={page} />
-      <main className="mx-auto w-full max-w-4xl px-4 py-8 sm:py-10">
-        <nav aria-label="Migas de pan" className="mb-4 text-xs text-[var(--theme-muted)]">
-          <ol className="flex flex-wrap items-center gap-1.5">
-            {page.breadcrumbs.map((crumb, index) => (
-              <li key={crumb.href} className="flex items-center gap-1.5">
-                {index > 0 ? <span className="opacity-50">/</span> : null}
-                <Link href={crumb.href} className="hover:text-[var(--theme-text)] transition-colors">
-                  {crumb.label}
-                </Link>
-              </li>
-            ))}
-          </ol>
-        </nav>
 
-        <header>
-          {page.kicker ? (
-            <p className="text-xs font-bold uppercase tracking-wider text-[var(--theme-accent)] mb-2">
-              {page.kicker}
-            </p>
-          ) : null}
-          <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-[var(--theme-text)] leading-tight">
-            {page.h1}
-          </h1>
-          <p className="mt-2.5 text-xs text-[var(--theme-muted)]">
-            Por <span className="font-semibold text-[var(--theme-text)]">{nicheConfig.author.name}</span> ·{" "}
-            {nicheConfig.author.role}
-          </p>
-        </header>
+      {isHome ? (
+        <section className="relative overflow-hidden border-b border-[var(--theme-border)] bg-[#080D16]">
+          <Image
+            src="/images/hero.jpg"
+            alt="Técnico especialista realizando detección de fuga de agua sin obras con geófono y termografía en Málaga"
+            width={1344}
+            height={768}
+            priority
+            fetchPriority="high"
+            className="absolute inset-0 h-full w-full object-cover object-center opacity-55"
+          />
+          <div
+            aria-hidden="true"
+            className="absolute inset-0 bg-gradient-to-r from-[#080D16]/95 via-[#080D16]/85 to-[#080D16]/65"
+          />
+          <div
+            aria-hidden="true"
+            className="absolute inset-0 bg-gradient-to-t from-[#080D16] via-transparent to-[#080D16]/50"
+          />
+
+          <div className="relative mx-auto w-full max-w-5xl px-4 py-12 sm:py-16 lg:py-20">
+            <div className="max-w-3xl">
+              {page.kicker ? (
+                <p className="inline-flex items-center gap-2 rounded-full border border-[var(--theme-accent)]/40 bg-[#080D16]/80 px-3.5 py-1 text-xs font-bold uppercase tracking-wider text-[var(--theme-accent)] backdrop-blur-sm">
+                  {page.kicker}
+                </p>
+              ) : null}
+
+              <h1 className="mt-4 text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white leading-[1.12]">
+                {page.h1}
+              </h1>
+
+              <p className="mt-3.5 text-sm sm:text-base text-slate-200 leading-relaxed">
+                Por <span className="font-semibold text-white">{nicheConfig.author.name}</span> ·{" "}
+                {nicheConfig.author.role}
+              </p>
+
+              <div className="mt-6 flex flex-col sm:flex-row sm:items-center gap-3">
+                <a
+                  href="#presupuesto"
+                  className="inline-flex min-h-[44px] items-center justify-center rounded-xl bg-[var(--theme-accent)] px-6 py-3 text-sm font-extrabold text-[var(--theme-accent-text)] hover:bg-[var(--theme-accent-hover)] transition-colors shadow-lg"
+                >
+                  {nicheConfig.monetization.ctaButtonText}
+                </a>
+                <a
+                  href={secondaryHref}
+                  className="inline-flex min-h-[44px] items-center justify-center rounded-xl border border-white/25 bg-[#080D16]/75 px-6 py-3 text-sm font-bold text-white hover:border-[var(--theme-accent)] hover:bg-[#101928] transition-colors backdrop-blur-sm"
+                >
+                  {secondaryLabel}
+                </a>
+              </div>
+            </div>
+
+            <div className="mt-10 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
+              {trustKpis.map((item) => (
+                <div
+                  key={item.label}
+                  className="rounded-xl border border-white/15 bg-[#080D16]/80 px-4 py-3 backdrop-blur-md"
+                >
+                  <p className="text-xs font-bold text-[var(--theme-accent)]">{item.label}</p>
+                  <p className="mt-0.5 text-xs text-slate-200 font-mono">{item.value}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+      ) : null}
+
+      <main className="mx-auto w-full max-w-4xl px-4 py-8 sm:py-10">
+        {!isHome ? (
+          <>
+            <nav aria-label="Migas de pan" className="mb-4 text-xs text-[var(--theme-muted)]">
+              <ol className="flex flex-wrap items-center gap-1.5">
+                {page.breadcrumbs.map((crumb, index) => (
+                  <li key={crumb.href} className="flex items-center gap-1.5">
+                    {index > 0 ? <span className="opacity-50">/</span> : null}
+                    <Link href={crumb.href} className="hover:text-[var(--theme-text)] transition-colors">
+                      {crumb.label}
+                    </Link>
+                  </li>
+                ))}
+              </ol>
+            </nav>
+
+            <header className="rounded-2xl border border-[var(--theme-border)] bg-[var(--theme-surface)]/80 px-5 py-6 sm:px-7">
+              {page.kicker ? (
+                <p className="inline-flex items-center rounded-full border border-[var(--theme-accent)]/30 bg-[var(--theme-accent)]/10 px-3 py-1 text-xs font-bold uppercase tracking-wider text-[var(--theme-accent)] mb-3">
+                  {page.kicker}
+                </p>
+              ) : null}
+              <h1 className="text-2xl sm:text-4xl font-extrabold tracking-tight text-[var(--theme-text)] leading-tight">
+                {page.h1}
+              </h1>
+              <p className="mt-2.5 text-xs text-[var(--theme-muted)]">
+                Por <span className="font-semibold text-[var(--theme-text)]">{nicheConfig.author.name}</span> ·{" "}
+                {nicheConfig.author.role}
+              </p>
+            </header>
+          </>
+        ) : null}
 
         <DirectAnswerBox
           directAnswer={page.directAnswer}
