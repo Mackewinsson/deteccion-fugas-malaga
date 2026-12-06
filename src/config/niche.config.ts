@@ -9,7 +9,7 @@ export interface CalculatorOption {
 }
 
 const siteUrl = (
-  process.env.SITE_URL || "https://deteccionfugasmalaga.es"
+  process.env.SITE_URL || "https://fugasmalaga.com"
 ).replace(/\/+$/, "");
 
 export const nicheConfig = {
