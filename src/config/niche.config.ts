@@ -102,5 +102,6 @@ export const nicheConfig = {
     { label: "Geófono vs Gas", href: "/tecnologias/geofono-vs-termografia-vs-gas-trazador/" },
     { label: "Informe Seguro", href: "/guias/informe-fuga-agua-seguro-hogar/" },
     { label: "Marbella", href: "/zonas/marbella/" },
+    { label: "Blog", href: "/blog/" },
   ],
 };

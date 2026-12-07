@@ -910,6 +910,530 @@ export const nichePages: NichePageData[] = [
       "zonas/marbella",
     ],
   },
+  {
+    slug: "blog/factura-agua-alta-sin-fuga-visible-que-hacer",
+    title: "Factura de Agua Alta sin Fuga Visible en Málaga: Cómo Localizarla en 2 Horas",
+    metaDescription:
+      "Qué hacer si sube la factura de EMASA, Acosol o Hidralia sin manchas de humedad en Málaga. Prueba del contador en 2 horas, causas habituales y precios de detección.",
+    kicker: "Blog Técnico · Consumo Oculto",
+    h1: "Factura de agua muy alta sin fuga visible en Málaga: cómo localizarla en 2 horas",
+    keyMetricBadge: "180 € – 390 € · Prueba 2 h",
+    directAnswer:
+      "Si tu factura de EMASA, Acosol o Hidralia se ha disparado sin manchas visibles, el 70 % de los casos se debe a una cisterna que pierde o una fuga enterrada tras el contador. Con la prueba del contador de 2 horas confirmas si hay pérdida activa. Localizar el punto exacto con geófono o gas trazador cuesta entre 180 € y 390 € con margen de 5 cm.",
+    datePublished: "2026-12-07",
+    dateModified: "2026-12-07",
+    breadcrumbs: [
+      { label: "Inicio", href: "/" },
+      { label: "Blog", href: "/blog/" },
+      {
+        label: "Factura de agua alta sin fuga visible",
+        href: "/blog/factura-agua-alta-sin-fuga-visible-que-hacer/",
+      },
+    ],
+    showCalculator: true,
+    serviceOffer: {
+      name: "Diagnóstico de consumo excesivo y fuga oculta en Málaga",
+      description:
+        "Localización electrónica de fugas tras el contador en viviendas, jardines y acometidas enterradas con informe válido para bonificación en compañía de aguas.",
+      lowPrice: 180,
+      highPrice: 390,
+      priceCurrency: "EUR",
+      unitText: "servicio",
+      areaServed: AREA_SERVED_ALL,
+    },
+    sections: [
+      {
+        heading: "Por qué sube la factura sin ver agua en el suelo ni en paredes",
+        paragraphs: [
+          "En viviendas unifamiliares, adosados y bajos de Málaga y la Costa del Sol, una tubería de polietileno enterrada bajo el jardín o la solera puede perder entre 40 y 150 litros por hora filtrándose directamente al subsuelo calizo sin aflorar a la superficie.",
+          "Antes de asumir una rotura bajo tierra, conviene descartar tres fugas silenciosas dentro de casa que suman entre 15 m³ y 45 m³ extra en un trimestre sin dejar mancha.",
+        ],
+        bullets: [
+          "Cisterna empotrada o de pie con mecanismo desgastado: un hilo continuo en el inodoro desperdicia 200–600 litros/día.",
+          "Válvula de seguridad de termo eléctrico o acumulador goteando hacia el desagüe.",
+          "Electrovalvula de riego automático o llenador automático de piscina bloqueado en apertura parcial.",
+          "Acometida privada entre el contador de fachada y la entrada de la vivienda.",
+        ],
+      },
+      {
+        heading: "La prueba del contador de 2 horas: cómo leer litros reales",
+        paragraphs: [
+          "Todos los contadores domésticos de EMASA, Acosol, Hidralia y Aqualia muestran metros cúbicos en negro y litros o fracciones en rojo (rueda dentada o dígito rojo). Con un consumo cero real dentro del inmueble, ese indicador rojo debe permanecer completamente inmóvil.",
+          "Si en 120 minutos con todas las llaves de aparatos cerradas el contador avanza aunque sea 2 litros, existe una fuga activa después del contador y la responsabilidad del consumo recae inicialmente sobre el titular.",
+        ],
+        bullets: [
+          "Cierra la llave de paso general interior de la vivienda: si el contador sigue girando, la fuga está en el tramo exterior o jardín.",
+          "Si el contador se detiene al cerrar la llave interior, la pérdida está dentro de la casa (cisterna, agua fría o ACS).",
+          "Anota las cifras exactas y haz foto con fecha y hora para acreditar el problema ante el técnico y la compañía de aguas.",
+        ],
+      },
+      {
+        heading: "Precios y tecnologías para localizar el punto sin abrir zanjas",
+        paragraphs: [
+          "Cuando la pérdida se produce bajo pavimento exterior, césped o solera de hormigón, abrir zanjas a ciegas supone entre 700 € y 2.400 € en demolición y reposición. Con gas trazador (mezcla inocua de nitrógeno e hidrógeno al 5 %) y geófono electroacústico se acota el punto exacto en 1,5–3 horas.",
+          "Una vez localizada y reparada la tubería, puedes solicitar bonificación por fuga oculta en EMASA, Acosol o Hidralia presentando el informe de detección, fotos de la rotura y la factura del fontanero.",
+        ],
+        bullets: [
+          "Vivienda o circuito interior con geófono y termografía: 180 – 320 €.",
+          "Acometida exterior o jardín enterrado con gas trazador: 220 – 390 €.",
+          "Informe técnico específico para refacturación en empresa de aguas: 45 – 90 €.",
+        ],
+      },
+    ],
+    howTo: {
+      title: "Protocolo en 2 horas ante una factura de agua disparada",
+      totalTimeIso: "PT2H",
+      steps: [
+        {
+          name: "Cierra grifos, riego y llenado de piscina",
+          text: "Asegúrate de que lavadora, lavavajillas, ósmosis inversa y riego automático estén desconectados durante la comprobación.",
+          duration: "PT10M",
+        },
+        {
+          name: "Fotografía el contador y espera 2 horas",
+          text: "Registra los dígitos negros y rojos de litros. Al cabo de 120 minutos sin uso, comprueba si el indicador rojo ha avanzado.",
+          duration: "PT120M",
+        },
+        {
+          name: "Sectoriza cerrando la llave general interior",
+          text: "Si sigue girando tras cerrar la entrada a la vivienda, el poro está en la acometida enterrada o jardín y requiere gas trazador.",
+          duration: "PT15M",
+        },
+      ],
+    },
+    faqs: [
+      {
+        question: "¿EMASA o Acosol devuelven el dinero de una factura alta por fuga oculta?",
+        answer:
+          "La mayoría de ordenanzas municipales en Málaga y Costa del Sol contemplan una bonificación o refacturación parcial si acreditas que la fuga era oculta y no visible, aportando informe técnico, fotos de la avería descubierta y factura oficial de reparación dentro del plazo habitual de 15 a 30 días.",
+      },
+      {
+        question: "¿Cuántos litros pierde una fuga pequeña que dispara el recibo?",
+        answer:
+          "Un poro de apenas 0,5 litros por minuto equivale a 720 litros al día y más de 64 m³ en un trimestre, lo que multiplica la factura al saltar a los tramos tarifarios más altos de consumo y saneamiento.",
+      },
+      {
+        question: "¿Se puede localizar una fuga enterrada sin romper el jardín o la entrada?",
+        answer:
+          "Sí. Inyectando gas trazador en la conducción presurizada y rastreando la superficie con detector de hidrógeno, el técnico marca el punto exacto con un margen de 5–10 cm sin excavar de más.",
+      },
+    ],
+    relatedSlugs: [
+      "precios/cuanto-cuesta-detectar-fuga-agua-malaga",
+      "guias/informe-fuga-agua-seguro-hogar",
+      "tecnologias/geofono-vs-termografia-vs-gas-trazador",
+    ],
+  },
+  {
+    slug: "blog/quien-paga-deteccion-fuga-agua-seguro-o-comunidad",
+    title: "¿Quién Paga la Detección de una Fuga de Agua: Seguro del Hogar o Comunidad?",
+    metaDescription:
+      "Descubre cuándo paga la búsqueda y localización de una fuga tu seguro del hogar, la comunidad de propietarios o el inquilino en Málaga y qué exige el perito.",
+    kicker: "Blog Técnico · Seguros y Comunidades",
+    h1: "¿Quién paga la detección de una fuga de agua: seguro del hogar o comunidad?",
+    keyMetricBadge: "300 € – 1.500 € · Cobertura póliza",
+    directAnswer:
+      "La detección de una fuga de agua oculta la paga el seguro del hogar (habitualmente entre 300 € y 1.500 € de límite) si afecta a una tubería privativa tras la llave de paso de la vivienda, o la comunidad de propietarios cuando la rotura está en un montante, bajante comunitaria o acometida general. El diagnóstico sin obras (180–320 €) tarda 1–2 horas e incluye informe pericial.",
+    datePublished: "2026-12-07",
+    dateModified: "2026-12-07",
+    breadcrumbs: [
+      { label: "Inicio", href: "/" },
+      { label: "Blog", href: "/blog/" },
+      {
+        label: "¿Quién paga la detección: seguro o comunidad?",
+        href: "/blog/quien-paga-deteccion-fuga-agua-seguro-o-comunidad/",
+      },
+    ],
+    comparisonTable: {
+      caption: "Responsable habitual del coste de localización y reparación según el origen de la fuga",
+      headers: [
+        "Ubicación de la fuga",
+        "Quién paga la detección",
+        "Límite habitual",
+        "Documentación necesaria",
+      ],
+      rows: [
+        {
+          cells: [
+            "Tubería privativa interior (tras llave de paso)",
+            "Seguro del hogar (garantía localización)",
+            "300 – 1.500 €",
+            "Informe técnico + factura desglosada",
+          ],
+          highlighted: true,
+        },
+        {
+          cells: [
+            "Montante general, bajante comunitaria o cubierta",
+            "Seguro de la comunidad / Comunidad",
+            "Según póliza multirriesgo edificio",
+            "Acta de localización + fotos de elemento común",
+          ],
+          highlighted: true,
+        },
+        {
+          cells: [
+            "Derivación entre contador centralizado y vivienda",
+            "Depende de estatutos (suele ser privativa)",
+            "180 – 390 €",
+            "Trazado de acometida + prueba manométrica",
+          ],
+        },
+        {
+          cells: [
+            "Junta de silicona, lechada o condensación",
+            "Propietario (mantenimiento, excluido)",
+            "No cubierto por póliza",
+            "Certificado de estanqueidad de tuberías",
+          ],
+        },
+      ],
+      footnote:
+        "Las coberturas dependen de las condiciones particulares de cada póliza y de los estatutos de la comunidad.",
+    },
+    sections: [
+      {
+        heading: "La regla de la llave de paso: privativa frente a comunitaria",
+        paragraphs: [
+          "En los edificios de pisos de Málaga, la frontera legal y pericial habitual entre lo comunitario y lo privativo se sitúa en el ramal individual a partir de la llave de paso general de la vivienda (o desde la salida del contador individual cuando discurre en exclusiva hacia ese piso).",
+          "Si la fuga está en una tubería general ascendente (montante), una bajante vertical compartida, el colector del garaje o un patio comunitario, el responsable de localizar y reparar es la comunidad de propietarios y su aseguradora multirriesgo.",
+        ],
+        bullets: [
+          "Revisa si la humedad aparece incluso con la llave de paso de tu vivienda cerrada durante 12 horas.",
+          "Comprueba si afecta solo al uso de tu baño o coincide con descargas de pisos superiores.",
+          "En urbanizaciones con jardines o piscinas comunitarias, las redes de riego generales suelen ser comunitarias.",
+        ],
+      },
+      {
+        heading: "Qué cubre la garantía de búsqueda y localización en tu póliza",
+        paragraphs: [
+          "Casi todas las pólizas de hogar con cobertura de daños por agua incluyen la partida de 'localización y reparación de fugas ocultas' con un sublímite que oscila entre 300 € y 1.500 €. Cuando el perito tarda 4 o 5 días y la pérdida daña al vecino inferior, la mayoría de compañías aceptan el reembolso de un especialista externo urgente.",
+        ],
+        bullets: [
+          "Llama primero a tu aseguradora para abrir el número de siniestro antes de iniciar trabajos.",
+          "Exige factura desglosada diferenciando 'detección electrónica no destructiva' de 'albañilería o fontanería'.",
+          "Asegúrate de que el informe incluya termografías, lectura de presión y punto exacto marcado.",
+        ],
+      },
+      {
+        heading: "Qué pasa si la póliza rechaza el siniestro o es mantenimiento",
+        paragraphs: [
+          "Los seguros excluyen habitualmente humedades por condensación, juntas de plato de ducha deterioradas, falta de mantenimiento o corrosión generalizada de tuberías de hierro antiguas. Aun así, un certificado de estanqueidad (180–240 €) evita discusiones entre vecinos y confirma por escrito que las tuberías a presión no pierden.",
+          "Si el piso está alquilado, la localización y reparación estructural de tuberías empotradas corresponde al propietario (art. 21 de la LAU), salvo negligencia demostrada del inquilino.",
+        ],
+      },
+    ],
+    howTo: {
+      title: "Cómo evitar que el seguro rechace el reembolso de la detección",
+      totalTimeIso: "PT45M",
+      steps: [
+        {
+          name: "Abre parte de siniestro y anota la referencia",
+          text: "Comunica el daño por agua a tu seguro o al administrador de fincas antes de picar ni cerrar el paso definitivo.",
+          duration: "PT15M",
+        },
+        {
+          name: "Solicita diagnóstico con informe pericial fotográfico",
+          text: "Pide al técnico especialista que documente presiones manométricas, termografía y trazado del circuito afectado.",
+          duration: "PT15M",
+        },
+        {
+          name: "Fotografía la tubería rota antes de cubrirla",
+          text: "Cuando el fontanero abra la baldosa marcada, toma fotos claras del poro o junta fallida junto al tramo sustituido.",
+          duration: "PT15M",
+        },
+      ],
+    },
+    faqs: [
+      {
+        question: "¿Puedo elegir yo a la empresa de detección si el seguro envía un fontanero sin geófono?",
+        answer:
+          "Si la compañía envía un operario que pretende picar el baño entero a ciegas, puedes solicitar por escrito localización sin obras o utilizar libre elección/reembolso según las condiciones de tu póliza.",
+      },
+      {
+        question: "¿Quién paga si la fuga afecta al techo del vecino pero viene de mi baño?",
+        answer:
+          "Si el origen está en una tubería privativa tuya, responde tu seguro del hogar (por daños por agua y responsabilidad civil). Si viene de una bajante común, responde el seguro de la comunidad.",
+      },
+      {
+        question: "¿El seguro de la comunidad cubre fugas en garajes o aljibes?",
+        answer:
+          "Sí, siempre que la conducción pertenezca a la red común del edificio y no sea una anomalía por falta de conservación manifiesta excluida en póliza.",
+      },
+    ],
+    relatedSlugs: [
+      "guias/informe-fuga-agua-seguro-hogar",
+      "precios/cuanto-cuesta-detectar-fuga-agua-malaga",
+      "zonas/fuengirola",
+    ],
+  },
+  {
+    slug: "blog/como-detectar-fuga-piscina-perdiendo-agua-malaga",
+    title: "Mi Piscina Pierde Agua en Málaga: Prueba del Cubo y Detección sin Vaciar",
+    metaDescription:
+      "Aprende a hacer la prueba del cubo en tu piscina en Málaga para diferenciar evaporación de fuga real, localizar si pierde por skimmers o vaso y precios sin vaciar.",
+    kicker: "Blog Técnico · Piscinas Costa del Sol",
+    h1: "Mi piscina pierde agua en Málaga: prueba del cubo y detección sin vaciar",
+    keyMetricBadge: "250 € – 450 € · Sin vaciar el vaso",
+    directAnswer:
+      "En Málaga, una piscina pierde entre 0,4 cm y 0,7 cm diarios por evaporación en verano; si baja más de 1,5–2 cm cada 24 horas existe una fuga real. La prueba del cubo de 24 horas confirma la pérdida antes de intervenir. La detección electrónica sin vaciar el vaso cuesta entre 250 € y 450 € y dura 2–3 horas.",
+    datePublished: "2026-12-07",
+    dateModified: "2026-12-07",
+    breadcrumbs: [
+      { label: "Inicio", href: "/" },
+      { label: "Blog", href: "/blog/" },
+      {
+        label: "Fuga en piscina: prueba del cubo y detección",
+        href: "/blog/como-detectar-fuga-piscina-perdiendo-agua-malaga/",
+      },
+    ],
+    showCalculator: true,
+    serviceOffer: {
+      name: "Detección de fugas en piscinas sin vaciar en Málaga",
+      description:
+        "Diagnóstico de pérdida de agua en piscinas mediante pruebas de presión por circuito, gas trazador, geófono subacuático y cámara endoscópica.",
+      lowPrice: 250,
+      highPrice: 450,
+      priceCurrency: "EUR",
+      unitText: "servicio",
+      areaServed: AREA_SERVED_ALL,
+    },
+    comparisonTable: {
+      caption: "Diagnóstico rápido según dónde se detiene el nivel del agua en la piscina",
+      headers: [
+        "Dónde para de bajar el nivel",
+        "Zona probable de la fuga",
+        "Prueba recomendada",
+        "¿Hay que vaciar?",
+      ],
+      rows: [
+        {
+          cells: [
+            "Justo debajo de la boca de los skimmers",
+            "Garganta del skimmer o tubería de aspiración",
+            "Presión en línea de skimmers + tinte",
+            "No",
+          ],
+          highlighted: true,
+        },
+        {
+          cells: [
+            "A la altura de las boquillas de impulsión",
+            "Colector de retorno o pasamuros de boquilla",
+            "Taponado + gas trazador bajo playa",
+            "No",
+          ],
+        },
+        {
+          cells: [
+            "A la altura de los focos LED / halógenos",
+            "Prensaestopas o tubo corrugado del nicho",
+            "Inspección subacuática + sellado en nicho",
+            "No",
+          ],
+        },
+        {
+          cells: [
+            "Sigue bajando por debajo de focos hacia el fondo",
+            "Tubería de sumidero de fondo o fisura en vaso",
+            "Presión en sumidero + geófono subacuático",
+            "Solo si requiere obra mayor en vaso",
+          ],
+          highlighted: true,
+        },
+      ],
+      footnote:
+        "Cierra el llenado automático antes de observar el punto de estabilización del nivel.",
+    },
+    sections: [
+      {
+        heading: "Cómo hacer correctamente la prueba del cubo en 24 horas",
+        paragraphs: [
+          "Con el viento de terral o poniente y las temperaturas de la Costa del Sol, una lámina de agua de 8 × 4 metros puede evaporar entre 150 y 280 litros diarios de forma natural. Para no confundirlo con una rotura, llena un cubo de plástico de 10–15 litros y apóyalo en el primer o segundo peldaño de la piscina.",
+          "Iguala el nivel interior del cubo con el nivel de la piscina, marca ambos con cinta aislante y desconecta el llenador automático. Repite dos mediciones de 24 horas: una con la depuradora funcionando en ciclo normal y otra con la depuradora totalmente apagada.",
+        ],
+        bullets: [
+          "Si el nivel de la piscina baja igual que el del cubo: solo es evaporación.",
+          "Si la piscina baja > 1 cm más que el cubo con la bomba encendida: la fuga suele estar en impulsión o válvula selectora.",
+          "Si baja más que el cubo incluso con la depuradora parada: fallo en aspiración, skimmers, foco o vaso.",
+        ],
+      },
+      {
+        heading: "Por qué no debes vaciar la piscina si sospechas una fuga",
+        paragraphs: [
+          "Vaciar un vaso en Málaga cuesta entre 150 € y 400 € en agua y químicos nuevos, pero el riesgo mayor es estructural: en parcelas con nivel freático o terreno arcilloso expansivo, dejar el vaso vacío puede provocar levantamientos o nuevas fisuras en el hormigón gunitado.",
+          "Además, las pruebas de presión, el trazado con tinte fluoresceína y el geófono subacuático necesitan el vaso lleno para trabajar con precisión milimétrica.",
+        ],
+      },
+      {
+        heading: "Qué incluye una detección profesional sin obras en piscina",
+        paragraphs: [
+          "El técnico aísla mediante tapones neumáticos cada circuito independiente (skimmers, limpiafondos, impulsión y sumidero de fondo) y los somete a prueba de estanqueidad con aire y manómetro calibrado. Si un circuito pierde presión, se introduce gas trazador para localizar bajo el gresite o la playa el punto exacto donde excavar.",
+        ],
+        bullets: [
+          "Prueba de presión en los 3–4 circuitos hidráulicos y revisión de válvula selectora.",
+          "Localización puntual con gas trazador bajo terraza o césped en un radio de ±10 cm.",
+          "Inspección con cámara endoscópica y geófono subacuático en boquillas, focos y sumidero.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "¿Cuánta pérdida en centímetros al día indica fuga segura en Málaga?",
+        answer:
+          "En meses cálidos, hasta 0,5–0,7 cm/día entra dentro de la evaporación habitual. A partir de 1,5 cm diarios o más de 1 cm de diferencia respecto a la prueba del cubo existe pérdida anormal.",
+      },
+      {
+        question: "¿Cuánto cuesta detectar una fuga de piscina en Marbella, Mijas o Estepona?",
+        answer:
+          "La tarifa habitual oscila entre 250 € y 450 € según el número de circuitos (skimmers, desbordante, climatización o spa integrado), incluyendo pruebas de presión y localización sin vaciar.",
+      },
+      {
+        question: "¿Puede perder agua por la válvula selectora hacia el desagüe?",
+        answer:
+          "Sí, es una de las averías más baratas de resolver: si la junta estrella de la válvula de 6 vías está pasada, envía agua al alcantarillado mientras filtra. Se comprueba viendo caudal en el visor o tubo de desagüe en modo filtración.",
+      },
+    ],
+    relatedSlugs: [
+      "servicios/deteccion-fugas-piscinas-sin-obras",
+      "zonas/marbella",
+      "zonas/mijas",
+    ],
+  },
+  {
+    slug: "blog/mancha-humedad-pared-suelo-radiante-o-tuberia",
+    title: "Mancha de Humedad en Pared o Suelo: Distinguir Condensación de Fuga",
+    metaDescription:
+      "Cómo saber si una mancha de humedad en pared o suelo en Málaga es condensación, filtración exterior o fuga en tubería o suelo radiante sin picar.",
+    kicker: "Blog Técnico · Diagnóstico de Humedades",
+    h1: "Mancha de humedad en pared o suelo: cómo distinguir condensación de fuga de tubería",
+    keyMetricBadge: "180 € – 320 € · Termografía IR",
+    directAnswer:
+      "Una fuga en tubería o suelo radiante provoca manchas localizadas, bajadas de presión en caldera de 0,5 a 1 bar en 24 horas y avance continuo del cerco en centímetros, mientras que la condensación aparece en puentes térmicos fríos sin consumo en el contador. El diagnóstico con termografía y geófono cuesta entre 180 € y 320 € y localiza el fallo en 1–2 horas.",
+    datePublished: "2026-12-07",
+    dateModified: "2026-12-07",
+    breadcrumbs: [
+      { label: "Inicio", href: "/" },
+      { label: "Blog", href: "/blog/" },
+      {
+        label: "Condensación vs fuga de tubería o suelo radiante",
+        href: "/blog/mancha-humedad-pared-suelo-radiante-o-tuberia/",
+      },
+    ],
+    showCalculator: true,
+    serviceOffer: {
+      name: "Diagnóstico termográfico de humedades y suelo radiante en Málaga",
+      description:
+        "Diferenciación instrumental entre condensación, capilaridad y fuga en tuberías o suelo radiante mediante cámara térmica FLIR, higrómetro y geófono.",
+      lowPrice: 180,
+      highPrice: 320,
+      priceCurrency: "EUR",
+      unitText: "servicio",
+      areaServed: AREA_SERVED_ALL,
+    },
+    comparisonTable: {
+      caption: "Señales clave para diferenciar el origen real de una mancha de humedad",
+      headers: [
+        "Tipo de humedad",
+        "Dónde aparece",
+        "Contador / Caldera",
+        "Prueba decisiva sin picar",
+      ],
+      rows: [
+        {
+          cells: [
+            "Fuga en tubería de agua fría / ACS",
+            "Junto a baño, cocina o paso de patinillo",
+            "El contador avanza con grifos cerrados",
+            "Geófono acústico + gas trazador",
+          ],
+          highlighted: true,
+        },
+        {
+          cells: [
+            "Fuga en calefacción o suelo radiante",
+            "Cerco templado bajo tarima o gres",
+            "La caldera cae 0,5–1 bar cada 12–48 h",
+            "Termografía infrarroja de serpentín + presión",
+          ],
+          highlighted: true,
+        },
+        {
+          cells: [
+            "Condensación ambiental",
+            "Esquinas exteriores, detrás de armarios, ventanas",
+            "Contador y caldera estables al 100 %",
+            "Termografía de puente térmico + higrómetro",
+          ],
+        },
+        {
+          cells: [
+            "Capilaridad del terreno",
+            "Rodapiés en plantas bajas (hasta 80–120 cm)",
+            "Contador estable; salitre en pintura",
+            "Medición dieléctrica de gradiente de humedad",
+          ],
+        },
+      ],
+      footnote:
+        "Confirmar el origen antes de picar evita obras inútiles de 500–1.800 € cuando el problema es ventilación o junta.",
+    },
+    sections: [
+      {
+        heading: "La prueba de presión en caldera: el chivato del suelo radiante",
+        paragraphs: [
+          "Si tienes calefacción por radiadores o suelo radiante y observas una zona del suelo anormalmente húmeda o un rodapié abombado, revisa el manómetro de la caldera en frío. En una instalación estanca, la aguja debe mantenerse fija entre 1,2 y 1,5 bares.",
+          "Si necesitas rellenar el circuito con la llave inferior cada pocos días porque cae por debajo de 0,8 bares, existe una fuga en el circuito cerrado de calefacción (que no mueve el contador de agua de la calle, pero sí pierde presión interna).",
+        ],
+        bullets: [
+          "Anota la presión exacta a la misma hora durante 48 horas con la calefacción apagada.",
+          "Si baja con la caldera encendida pero se frena en frío, suele haber microfuga que dilata al calentar.",
+          "La cámara termográfica dibuja cada bucle del suelo radiante y revela el halo térmico donde escapa el agua caliente.",
+        ],
+      },
+      {
+        heading: "Cómo distinguir condensación o ducha mal sellada sin abrir pared",
+        paragraphs: [
+          "En zonas costeras de Málaga, Marbella o Estepona la humedad relativa supera con frecuencia el 75 %, generando moho negro en esquinas frías de dormitorios y detrás de cabeceros. A diferencia de una rotura hidráulica, la condensación no tiene foco puntual húmedo profundo, desaparece al ventilar y no altera las presiones.",
+          "Otro falso positivo muy común ocurre tras la pared de la ducha: las juntas de silicona o lechada abiertas dejan pasar agua solo cuando alguien se ducha. Una prueba con cámara térmica y tinte en las esquinas del plato permite confirmarlo en 30 minutos sin romper un solo azulejo.",
+        ],
+      },
+      {
+        heading: "Cuánto cuesta el diagnóstico termográfico y qué incluye",
+        paragraphs: [
+          "Una inspección completa con termografía infrarroja de alta resolución, higrómetro sin contacto, prueba de estanqueidad y geófono cuesta entre 180 € y 320 € en vivienda estándar.",
+          "El informe resultante sirve tanto para saber exactamente qué baldosa levantar en caso de fuga como para acreditar ante el seguro o el propietario si el origen es una filtración comunitaria o condensación.",
+        ],
+        bullets: [
+          "Localización precisa de serpentines de suelo radiante antes de atornillar o reparar.",
+          "Detección de fugas en bajantes mediante endoscopio y contraste térmico.",
+          "Certificado técnico de estanqueidad si las conducciones a presión están intactas.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "¿La cámara térmica ve el agua a través de azulejos o suelo de madera?",
+        answer:
+          "No ve literalmente a través del material, pero detecta diferencias superficiales de temperatura de hasta 0,05 °C causadas por el agua fría o caliente filtrada o por el enfriamiento por evaporación, revelando la silueta exacta de la mancha oculta.",
+      },
+      {
+        question: "¿Por qué la humedad sube por el rodapié si no hay tuberías en esa pared?",
+        answer:
+          "El agua bajo la solería o bajo una tarima flotante se desplaza horizontalmente por la capa de mortero nivelador hasta encontrar el tabique más próximo, ascendiendo por capilaridad hasta 30–60 cm.",
+      },
+      {
+        question: "¿Puede una fuga en el vecino provocar humedad sin que mi contador gire?",
+        answer:
+          "Sí. Si tu contador y tu caldera mantienen lecturas totalmente estables durante 12–24 horas, el aporte de agua procede de otra vivienda, una bajante comunitaria o una filtración de fachada/cubierta.",
+      },
+    ],
+    relatedSlugs: [
+      "tecnologias/geofono-vs-termografia-vs-gas-trazador",
+      "precios/cuanto-cuesta-detectar-fuga-agua-malaga",
+      "guias/informe-fuga-agua-seguro-hogar",
+    ],
+  },
   ...ZONES.map(buildZonePage),
 ];
 
